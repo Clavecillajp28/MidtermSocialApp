@@ -1,0 +1,37 @@
+name: mood_posting_app
+description: Mood-Based Social Posting App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ─── Firebase ────────────────────────────────────────────────
+  firebase_core: ^2.32.0          # Required base for all Firebase services
+  firebase_auth: ^4.20.0          # Authentication (login / signup)
+  cloud_firestore: ^4.14.0        # Database for posts, users, comments
+  firebase_storage: ^11.7.7       # Storage for profile pictures / post images
+
+  # ─── State Management ────────────────────────────────────────
+  provider: ^6.1.1                # Simple state management
+
+  # ─── UI Utilities ────────────────────────────────────────────
+  cached_network_image: ^3.3.1    # Cache and display network images
+  image_picker: ^1.0.7            # Pick images from gallery/camera
+  timeago: ^3.6.1                 # "2 minutes ago" timestamp format
+  google_fonts: ^6.1.0            # Custom fonts (Poppins used in app)
+  uuid: ^4.3.3                    # Generate unique IDs for posts
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/             # Folder for local images (create this folder)
